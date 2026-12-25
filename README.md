@@ -1,5 +1,7 @@
 # Multicommodity flow, the relaxation time and the diameter
 
+Zenodo: [doi:10.5281/zenodo.23329517](https://doi.org/10.5281/zenodo.23329517) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
 
 For a finite reversible Markov chain, the flow parameter (the least congestion of a family of unit flows from each
